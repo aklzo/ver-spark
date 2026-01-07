@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from experiments import multiprocessing_spark
+from verifications import multiprocessing_spark
 
 
 def main() -> int:
